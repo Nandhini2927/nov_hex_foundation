@@ -1,13 +1,13 @@
 package Day2assignment;
 import java.util.*;
-public class LoginService {
+public class LoginValidation {
 	Map<String, String> map = new HashMap<>();
 
-    public LoginService() {
+    public LoginValidation(){
 
-        map.put("harry", "potter@123");
-        map.put("ronald", "ronald@123");
-        map.put("hermione", "hermione@123");
+        map.put("nandhu", "nandhu@123");
+        map.put("navii", "navi@456");
+        map.put("babu", "babu@789");
 
     }
 

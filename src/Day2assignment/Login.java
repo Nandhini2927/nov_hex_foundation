@@ -9,23 +9,23 @@ public class Login {
 
   
 
-        System.out.println("Username: ");
+        System.out.println(" Enter your Username: ");
         String username = sc.next();
 
-        System.out.println("Password: ");
+        System.out.println("Enter your Password: ");
         String password = sc.next();
 
-        LoginService loginService = new LoginService();
+        LoginValidation log = new LoginValidation();
 
-        boolean isValid = loginService.validate(username, password);
+        boolean isValid = log.validate(username, password);
 
         if (isValid) {
             System.out.println("Welcome " + username);
-            System.out.println("Now you can access the system");
+            System.out.println("Now you can access the system!!!");
         }
         else {
             System.out.println("Invalid Credentials..");
-            System.out.println("System exit");
+       
         }
 
        
